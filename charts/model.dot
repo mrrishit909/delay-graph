@@ -1,0 +1,16 @@
+digraph M {
+  graph [bgcolor="#0b0b0b", rankdir=LR, nodesep=0.35, ranksep=0.7, fontname="Helvetica", fontcolor="#8a8a87", fontsize=11, labelloc=t, label="The graph model, with illustrative numbers (not a real flight)"];
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, fontcolor="#f2f2f0", color="#3a3a3a"];
+  edge [color="#8a8a87", fontname="Helvetica", fontsize=10, fontcolor="#c8c8c4"];
+  dfw [label="Airport DFW", fillcolor="#2a2a2a"];
+  ord [label="Airport ORD", fillcolor="#2a2a2a"];
+  lga [label="Airport LGA", fillcolor="#2a2a2a"];
+  f1 [label="Flight 1\nleft 75 min late\n(root)", fillcolor="#4a2414"];
+  f2 [label="Flight 2\nleft 52 min late", fillcolor="#5a3a20"];
+  f3 [label="Flight 3\nleft 20 min late", fillcolor="#5a3a20"];
+  f4 [label="Flight 4\non time", fillcolor="#1f3b5c"];
+  f1 -> f2 [label="NEXT\nturn 45 min"]; f2 -> f3 [label="NEXT\nturn 50 min"]; f3 -> f4 [label="NEXT\nturn 95 min"];
+  f1 -> dfw [label="FROM", style=dashed]; f1 -> ord [label="TO", style=dashed]; f2 -> ord [label="FROM", style=dashed];
+  f2 -> lga [label="TO", style=dashed];
+  {rank=same; f1; f2; f3; f4}
+}
