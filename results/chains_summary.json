@@ -1,0 +1,9 @@
+{
+  "roots": 28615,
+  "roots_that_spread": 13242,
+  "downstream_flights_delayed": 22113,
+  "downstream_delay_minutes": 2437524,
+  "root_delay_minutes": 4693521,
+  "turn_buffer_seconds": 0.51,
+  "chains_seconds": 1.21
+}

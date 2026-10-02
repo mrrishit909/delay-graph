@@ -1,0 +1,5 @@
+period,roots,mean_downstream_flights,pct_spread
+before 10:00,6252,1.32,58.3
+10:00-13:59,5612,1.16,66.0
+14:00-17:59,8530,0.72,55.3
+18:00 or later,8221,0.15,14.2

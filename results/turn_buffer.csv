@@ -1,0 +1,7 @@
+scheduled_turn_min,late_arrivals,pct_next_leaves_late,mean_minutes_absorbed
+1: under 40,12071,95.5,-18.1
+2: 40-54,34990,92.0,-10.2
+3: 55-69,21913,80.6,-3.1
+4: 70-89,11896,63.3,9.0
+5: 90-119,5385,48.3,26.8
+6: 120 or more,8074,41.1,71.3
