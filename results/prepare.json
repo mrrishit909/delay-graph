@@ -1,0 +1,9 @@
+{
+  "flights": 607577,
+  "cancelled": 10019,
+  "diverted": 2363,
+  "aircraft": 5654,
+  "airports": 351,
+  "leg_links": 427664,
+  "median_sched_turn_min": 55
+}
